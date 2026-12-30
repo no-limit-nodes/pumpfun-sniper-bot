@@ -412,6 +412,22 @@ Released under the [MIT License](LICENSE).
 
 This software is provided for education and research. It is not financial advice. Trading memecoins can lose all of your funds, and many PumpFun tokens are scams. Paper trading is the default, and nothing is signed or sent until you pass `--live`. You are responsible for your keys, your trades and complying with the laws where you live.
 
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [pumpfun-api](https://github.com/no-limit-nodes/pumpfun-api): Self-hosted pump.fun API for price, bonding curve, trades and launches
+- [pumpfun-historical-data](https://github.com/no-limit-nodes/pumpfun-historical-data): Pump.fun historical data sample with DuckDB backtesting recipes
+- [pumpfun-telegram-alert-bot](https://github.com/no-limit-nodes/pumpfun-telegram-alert-bot): Pump.fun launch, graduation and whale alerts to Telegram or Discord
+- [dexscreener-api-alternative](https://github.com/no-limit-nodes/dexscreener-api-alternative): Self-hosted token price, liquidity and pool API for Solana
+- [solana-token-risk-scanner](https://github.com/no-limit-nodes/solana-token-risk-scanner): Check mint authority, freeze authority and risky Token-2022 extensions
+- [solana-copy-trading-bot](https://github.com/no-limit-nodes/solana-copy-trading-bot): Mirror a Solana wallet's buys and sells in real time
+- [SOL-dex-arbitrage-scanner](https://github.com/no-limit-nodes/SOL-dex-arbitrage-scanner): Rank Solana DEX arbitrage opportunities by net edge after fees
+- [solana-wallet-pnl-tracker](https://github.com/no-limit-nodes/solana-wallet-pnl-tracker): Estimate realized PnL and open positions for a Solana wallet
+- [solana-wallet-alerts](https://github.com/no-limit-nodes/solana-wallet-alerts): Monitor Solana wallets over WebSockets with Telegram and Discord alerts
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
+
 ---
 
 <p align="center">
